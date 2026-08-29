@@ -1,0 +1,24 @@
+# InsightEngine — E-Commerce Customer Analytics
+# Core data stack
+pandas>=2.0
+numpy>=1.24
+
+# Machine learning
+scikit-learn>=1.3
+joblib>=1.3
+
+# Visualization (notebooks)
+matplotlib>=3.7
+seaborn>=0.12
+
+# Visualization (dashboard)
+plotly>=5.18
+
+# Dashboard
+streamlit>=1.30
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.25
+nbformat>=5.9
+nbclient>=0.8
